@@ -1,0 +1,2 @@
+kind,offset,value
+MMIO_WRITE,0x8,0xff101020
